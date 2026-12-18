@@ -1,4 +1,7 @@
-![VntriBuilds — Always curious. Always building.](assets/banner.png)
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/banner-mobile.svg">
+  <img src="assets/banner.png" alt="VntriBuilds — Always curious. Always building.">
+</picture>
 
 ## <img src="assets/mark-lime.png" width="14" alt=""> Hey, I'm Ari.
 
@@ -13,7 +16,7 @@ I like figuring out how things work, experimenting with new tools, and turning i
 | **AI & automation** | Agent workflows, intelligent tools, and AI-assisted development. |
 | **Software & web** | Interactive applications, useful tools, and digital experiences. |
 | **Creative development** | Game development, 3D environments, and interactive design. |
-| **Digital entrepreneurship** | Where technology, creativity, and business come together. |
+| **Digital entre&shy;preneurship** | Where technology, creativity, and business come together. |
 
 
 ## <img src="assets/mark-orange.png" width="14" alt=""> In the works
